@@ -1,0 +1,6 @@
+streamlit
+groq
+google-genai
+pydantic
+python-dotenv
+imageio-ffmpeg

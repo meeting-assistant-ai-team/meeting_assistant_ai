@@ -1,0 +1,18 @@
+[
+ {"name": "changed deadline",
+  "lines": ["Neha will finish the poster by Monday.", "Actually Monday is too tight.", "Neha, make it Wednesday instead."],
+  "tasks": [{"keyword": "poster", "owner": "Neha", "deadline": ["Wednesday"], "status": "active"}]},
+ {"name": "vague owner",
+  "lines": ["Someone needs to email the sponsors.", "I'll do it.", "We should also print the certificates sometime."],
+  "tasks": [{"keyword": "sponsor", "owner": "unknown", "deadline": ["unknown"], "status": "active"}],
+  "optional": ["certificate"]},
+ {"name": "cancel then revive",
+  "lines": ["Arjun, book the auditorium by Tuesday.", "Cancel that, we will meet online.", "Wait, the principal wants it offline.", "Arjun, go ahead and book the auditorium."],
+  "tasks": [{"keyword": "auditorium", "owner": "Arjun", "deadline": ["Tuesday", "unknown"], "status": "active"}]},
+ {"name": "ideas versus decisions",
+  "lines": ["Maybe we could add a quiz round.", "What if the entry fee is fifty rupees?", "No, we agreed the event will be free.", "Do we have a projector? I am not sure.", "Kavya will check on the projector."],
+  "tasks": [{"keyword": "projector", "owner": "Kavya", "deadline": ["unknown"], "status": "active"}]},
+ {"name": "cancelled task",
+  "lines": ["Ravi, order the trophies by Friday.", "Actually drop the trophies, we have no budget."],
+  "tasks": [{"keyword": "troph", "owner": "Ravi", "deadline": ["Friday", "unknown"], "status": "cancelled"}]}
+]
